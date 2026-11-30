@@ -21,7 +21,7 @@ public class LobbyManager(
     ILogger<LobbyManager> logger) : ILobbyManager
 {
     public static readonly IReadOnlySet<int> AllowedAnswerTimes = new HashSet<int> { 15, 30, 45, 60 };
-    public static readonly IReadOnlySet<int> AllowedRounds = new HashSet<int> { 5, 10, 15, 20 };
+    public static readonly IReadOnlySet<int> AllowedRounds = new HashSet<int> { 1, 5, 10, 15, 20 };
     public const int MinPlayers = 2;
     public const int MaxPlayers = 8;
     public const int MaxCodeAttempts = 10;
